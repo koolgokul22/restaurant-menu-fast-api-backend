@@ -2,6 +2,7 @@
 
 **A FastAPI backend that serves a 100-dish Indian restaurant menu across 11 categories: list every dish, filter by category, or fetch one item, with fully documented OpenAPI schemas.**
 
+[![CI](https://github.com/koolgokul22/restaurant-menu-fast-api-backend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/koolgokul22/restaurant-menu-fast-api-backend/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?logo=pydantic&logoColor=white)
@@ -59,8 +60,16 @@ uvicorn main:app --reload
 
 Interactive docs: http://127.0.0.1:8000/docs
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+GitHub Actions runs the same tests on every push and pull request.
+
 ## Roadmap
 
-- Automated tests with pytest
 - Create, update and delete endpoints
 - Database storage
