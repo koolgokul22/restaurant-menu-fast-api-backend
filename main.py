@@ -19,12 +19,12 @@ app = FastAPI(
     description="Provides real-time access to menu items, pricing, availability, and category filtering.",
     version="1.0.0",
     contact={
-        "name": "API Support Team",
-        "email": "support@api-dev-team.com",
+        "name": "koolgokul22",
+        "url": "https://github.com/koolgokul22",
     },
     license_info={
         "name": "MIT License",
-        "url": "https://opensource.org",
+        "url": "https://opensource.org/license/mit",
     },
      openapi_tags=tags_metadata,
 )

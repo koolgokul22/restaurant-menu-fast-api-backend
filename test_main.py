@@ -51,3 +51,8 @@ def test_unknown_item_id_is_not_found():
 def test_non_numeric_item_id_is_rejected():
     response = client.get("/menu/abc")
     assert response.status_code == 422
+
+
+def test_openapi_contact_points_to_the_author():
+    contact = client.get("/openapi.json").json()["info"]["contact"]
+    assert contact == {"name": "koolgokul22", "url": "https://github.com/koolgokul22"}
